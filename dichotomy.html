@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simulateur d'expériences - Paradoxe de la Dichotomie">
+    <title>Quantum Simulator | Dichotomie</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu de Navigation Global -->
+    <nav class="glass-nav">
+        <div class="nav-brand">QuantumLab</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Fentes d'Young</a></li>
+            <li><a href="entanglement.html">Intrication</a></li>
+            <li><a href="schrodinger.html">Superposition</a></li>
+            <li><a href="zenon.html">Effet Zénon</a></li>
+            <li><a href="dichotomy.html" class="active">Dichotomie</a></li>
+            <li><a href="relativity.html">Relativité</a></li>
+        </ul>
+    </nav>
+
+    <div class="glass-panel info-panel">
+        <header>
+            <h1>Dichotomie.</h1>
+            <p class="subtitle">L'infiniment petit mathématique</p>
+        </header>
+
+        <main>
+            <div class="stat-box">
+                <span class="stat-label">Distance Restante à Parcourir</span>
+                <span class="stat-value" id="score" style="font-size: 1.5rem; word-break: break-all;">100%</span>
+            </div>
+            
+            <div class="controls" style="flex-direction: column; gap: 10px;">
+                <button id="stepBtn" class="btn-secondary" style="background-color: var(--accent); color: #000;">+1 ÉTAPE (50% de la distance)</button>
+                <button id="autoBtn" class="btn-secondary">MODE AUTOMATIQUE</button>
+                <button id="restartBtn" class="btn-secondary" style="background-color: #ef4444;">RESET</button>
+            </div>
+
+            <div class="instructions">
+                <h3>Contrôles</h3>
+                <ul>
+                    <li><kbd>Espace</kbd> ou <kbd>Clic</kbd> pour avancer manuellement d'une étape.</li>
+                    <li><kbd>A</kbd> pour basculer en vitesse automatique infinie.</li>
+                </ul>
+            </div>
+            
+            <div class="explanation">
+                <h3>Le Paradoxe de la Dichotomie</h3>
+                <p>Énoncé par <strong>Zénon d'Élée</strong> dans l'Antiquité : pour qu'une flèche atteigne sa cible, elle doit d'abord atteindre la moitié du trajet.</p>
+                <p>Puis, il lui reste l'autre moitié à parcourir. Pour la faire, elle devra forcément d'abord arriver à la moitié de cette deuxième moitié. Puis la moitié du nouveau bout restant... <em>à l'infini</em>.</p>
+                <p>Comme toute longueur peut être divisée mathématiquement par deux, le nombre d'étapes est infini, et la cible n'est jamais atteinte, la distance (bien qu'infime) n'est jamais égale à 0. Observons cette limite asymptotique !</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Canvas pour la simulation -->
+    <canvas id="dichoCanvas"></canvas>
+
+    <script src="dichotomy.js"></script>
+</body>
+</html>

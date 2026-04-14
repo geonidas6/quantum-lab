@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simulateur d'expériences quantiques - Superposition">
+    <title>Quantum Simulator | Superposition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu de Navigation Global -->
+    <nav class="glass-nav">
+        <div class="nav-brand">QuantumLab</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Fentes d'Young</a></li>
+            <li><a href="entanglement.html">Intrication</a></li>
+            <li><a href="schrodinger.html" class="active">Superposition</a></li>
+            <li><a href="zenon.html">Effet Zénon</a></li>
+            <li><a href="dichotomy.html">Dichotomie</a></li>
+            <li><a href="relativity.html">Relativité</a></li>
+        </ul>
+    </nav>
+
+    <div class="glass-panel info-panel">
+        <header>
+            <h1>Superposition.</h1>
+            <p class="subtitle">Effondrement de la Fonction d'Onde</p>
+        </header>
+
+        <main>
+            <div class="stat-box">
+                <span class="stat-label">Observation Actuelle</span>
+                <span class="stat-value" id="score">Indéterminé</span>
+            </div>
+            
+            <div class="controls">
+                <button id="restartBtn" class="btn-secondary">OBSERVER (Effondrement)</button>
+            </div>
+
+            <div class="instructions">
+                <h3>Contrôles</h3>
+                <ul>
+                    <li><kbd>Espace</kbd> ou <kbd>Clic</kbd> sur le bouton pour observer le système et briser la superposition.</li>
+                </ul>
+            </div>
+            
+            <div class="explanation">
+                <h3>L'Expérience Expliquée</h3>
+                <p>En mécanique quantique, tant qu'un système n'est pas observé, il se trouve dans une <strong>combinaison linéaire de tous ses états possibles</strong> (Superposition).</p>
+                <p>C'est la fameuse expérience de la pensée du <em>Chat de Schrödinger</em> (à la fois mort et vivant).</p>
+                <p>Le simple fait d'interagir avec le système (Observer) force l'univers à "choisir" un seul état définitif, c'est ce qu'on appelle "l'effondrement de la fonction d'onde".</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Canvas pour la simulation -->
+    <canvas id="schrodingerCanvas"></canvas>
+
+    <script src="schrodinger.js"></script>
+</body>
+</html>

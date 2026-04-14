@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simulateur d'expériences - Relativité Restreinte">
+    <title>Quantum Simulator | Relativité</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu de Navigation Global -->
+    <nav class="glass-nav">
+        <div class="nav-brand">QuantumLab</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Fentes d'Young</a></li>
+            <li><a href="entanglement.html">Intrication</a></li>
+            <li><a href="schrodinger.html">Superposition</a></li>
+            <li><a href="zenon.html">Effet Zénon</a></li>
+            <li><a href="dichotomy.html">Dichotomie</a></li>
+            <li><a href="relativity.html" class="active">Relativité</a></li>
+        </ul>
+    </nav>
+
+    <div class="glass-panel info-panel">
+        <header>
+            <h1>Relativité.</h1>
+            <p class="subtitle">L'illusion de la Simultanéité</p>
+        </header>
+
+        <main>
+            <div class="stat-box">
+                <span class="stat-label">Décalage de Réception (Train)</span>
+                <span class="stat-value" id="score">0 ms</span>
+            </div>
+            
+            <div class="controls">
+                <button id="restartBtn" class="btn-secondary">GÉNÉRER LA FOUDRE ⚡</button>
+            </div>
+
+            <div class="instructions">
+                <h3>Contrôles</h3>
+                <ul>
+                    <li><kbd>Espace</kbd> ou <kbd>Clic</kbd> pour déclencher un double impact de feu de chaque côté du train.</li>
+                </ul>
+            </div>
+            
+            <div class="explanation">
+                <h3>L'Expérience Expliquée</h3>
+                <p><strong>Relativité d'Einstein (1905)</strong> : Regardez l'écran, il est coupé en deux vues de la même scène : un observateur se trouve sur "Le Quai", l'autre se trouve dans "Le Train".</p>
+                <p>Deux éclairs frappent simultanément l'avant et l'arrière du convoi. Pour l'homme sur le quai (Immobiile) : la lumière met le même temps à le rejoindre au milieu, les éclairs sont <strong>simultanés</strong>.</p>
+                <p>Pour le passager allant à haute vélocité vers l'avant : la lumière de l'avant l'atteint avant. <strong>Le présent n'est pas absolu, tout dépend de notre vitesse !</strong></p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Canvas pour la simulation -->
+    <canvas id="relativityCanvas"></canvas>
+
+    <script src="relativity.js"></script>
+</body>
+</html>

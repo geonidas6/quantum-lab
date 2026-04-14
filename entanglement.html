@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simulateur d'expériences quantiques - Intrication">
+    <title>Quantum Simulator | Intrication</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu de Navigation Global -->
+    <nav class="glass-nav">
+        <div class="nav-brand">QuantumLab</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Fentes d'Young</a></li>
+            <li><a href="entanglement.html" class="active">Intrication</a></li>
+            <li><a href="schrodinger.html">Superposition</a></li>
+            <li><a href="zenon.html">Effet Zénon</a></li>
+            <li><a href="dichotomy.html">Dichotomie</a></li>
+            <li><a href="relativity.html">Relativité</a></li>
+        </ul>
+    </nav>
+
+    <div class="glass-panel info-panel">
+        <header>
+            <h1>Intrication.</h1>
+            <p class="subtitle">Action Fantomatique à Distance</p>
+        </header>
+
+        <main>
+            <div class="stat-box">
+                <span class="stat-label">Mesures effectuées</span>
+                <span class="stat-value" id="score">0</span>
+            </div>
+            
+            <div class="controls">
+                <button id="restartBtn" class="btn-secondary">Générer Paire Intriquée</button>
+            </div>
+
+            <div class="instructions">
+                <h3>Contrôles</h3>
+                <ul>
+                    <li><kbd>Clic Gauche</kbd> : Mesurer particule gauche</li>
+                    <li><kbd>Clic Droit</kbd> : Mesurer particule droite</li>
+                </ul>
+            </div>
+            
+            <div class="explanation">
+                <h3>L'Expérience Expliquée</h3>
+                <p>Deux particules sont intriquées à la source puis séparées.</p>
+                <p>Leurs états (Spin Up ⬆️ ou Down ⬇️) sont indéfinis jusqu'à ce qu'une mesure soit faite sur l'une d'elles.</p>
+                <p>Mesurez l'une d'entre elles en cliquant dessus : son état est tiré au hasard, mais l'autre particule prendra <strong>instantanément</strong> l'état opposé, quelle que soit la distance !</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Canvas pour la simulation -->
+    <canvas id="entanglementCanvas"></canvas>
+
+    <script src="entanglement.js"></script>
+</body>
+</html>

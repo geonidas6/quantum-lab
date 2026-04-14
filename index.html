@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simulateur d'expériences quantiques - Fentes d'Young">
+    <title>Quantum Simulator | Double Slit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu de Navigation Global -->
+    <nav class="glass-nav">
+        <div class="nav-brand">QuantumLab</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Fentes d'Young</a></li>
+            <li><a href="entanglement.html">Intrication</a></li>
+            <li><a href="schrodinger.html">Superposition</a></li>
+            <li><a href="zenon.html">Effet Zénon</a></li>
+            <li><a href="dichotomy.html">Dichotomie</a></li>
+            <li><a href="relativity.html">Relativité</a></li>
+        </ul>
+    </nav>
+
+    <div class="glass-panel info-panel">
+        <header>
+            <h1>Fentes d'Young.</h1>
+            <p class="subtitle">Dualité Onde-Particule</p>
+        </header>
+
+        <main>
+            <div class="stat-box">
+                <span class="stat-label">Particules détectées</span>
+                <span class="stat-value" id="score">0</span>
+            </div>
+            
+            <div class="controls">
+                <button id="restartBtn" class="btn-secondary">Restart Experiment</button>
+            </div>
+
+            <div class="instructions">
+                <h3>Contrôles</h3>
+                <ul>
+                    <li><kbd>Z</kbd> / <kbd>S</kbd> : Épaisseur de la barrière</li>
+                    <li><kbd>Q</kbd> / <kbd>D</kbd> : Écartement des fentes</li>
+                    <li><kbd>↑</kbd> / <kbd>↓</kbd> : Fréquence d'émission</li>
+                </ul>
+            </div>
+            
+            <div class="explanation">
+                <h3>L'Expérience Expliquée</h3>
+                <p>Dans cette expérience classique, une particule quantique (ex: électron) est envoyée vers une paroi trouée de deux fentes.</p>
+                <p>Lorsqu'elle n'est pas observée en vol, elle se comporte comme une onde de probabilité et passe par <strong>les deux fentes à la fois</strong>, créant sur l'écran un <em>motif d'interférence</em>.</p>
+                <p>C'est l'essence même de la mécanique quantique : la particule interfère avec elle-même !</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Canvas pour la simulation -->
+    <canvas id="quantumCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>

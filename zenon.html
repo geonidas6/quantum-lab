@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simulateur d'expériences quantiques - Effet Zénon">
+    <title>Quantum Simulator | Effet Zénon</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu de Navigation Global -->
+    <nav class="glass-nav">
+        <div class="nav-brand">QuantumLab</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Fentes d'Young</a></li>
+            <li><a href="entanglement.html">Intrication</a></li>
+            <li><a href="schrodinger.html">Superposition</a></li>
+            <li><a href="zenon.html" class="active">Effet Zénon</a></li>
+            <li><a href="dichotomy.html">Dichotomie</a></li>
+            <li><a href="relativity.html">Relativité</a></li>
+        </ul>
+    </nav>
+
+    <div class="glass-panel info-panel">
+        <header>
+            <h1>Effet Zénon.</h1>
+            <p class="subtitle">L'Observation qui Fige le Temps</p>
+        </header>
+
+        <main>
+            <div class="stat-box">
+                <span class="stat-label">Stabilité de l'État</span>
+                <span class="stat-value" id="score">100%</span>
+            </div>
+            
+            <div class="controls">
+                <button id="restartBtn" class="btn-secondary">MESURER (Clic Répété)</button>
+            </div>
+
+            <div class="instructions">
+                <h3>Contrôles</h3>
+                <ul>
+                    <li><kbd>Clic</kbd> sur le bouton pour effectuer une "Observation".</li>
+                    <li>Ne faites rien : le système évoluera naturellement.</li>
+                </ul>
+            </div>
+            
+            <div class="explanation">
+                <h3>Le Paradoxe de Zénon Expliqué</h3>
+                <p>Dans la physique antique, Zénon affirmait que le mouvement est impossible, car à chaque instant (si on l'observe), une flèche en l'air est immobile.</p>
+                <p>En mécanique quantique, ceci devient réalité (<strong>Effet Zénon Quantique</strong>) ! Un système n'évoluant que s'il n'est pas observé, <em>une mesure fréquente</em> "remet à zéro" sa probabilité d'évolution.</p>
+                <p><strong>Testez :</strong> La particule va changer de couleur/se désintégrer. Si vous la "mesurez" sans cesse en martelant le bouton, elle restera stable infiniment !</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Canvas pour la simulation -->
+    <canvas id="zenonCanvas"></canvas>
+
+    <script src="zenon.js"></script>
+</body>
+</html>
